@@ -12,6 +12,14 @@ A Streamlit dashboard for supervising AI data collection operations. This projec
 - Scenario and incident summaries
 - Downloadable CSV reports
 
+Small dashboard that tracks:
+total sessions collected
+quality pass/fail rate
+missing clips
+route coverage
+incidents by category
+operator performance trends
+
 ## Setup
 
 ```bash
